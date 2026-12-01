@@ -3,29 +3,103 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BhejoCalculator – GST, EMI, SIP, FD & Cash Counter</title>
-  <meta name="description" content="BhejoCalculator is a fast, simple, and accurate financial calculator app. GST, EMI, SIP, FD & Cash Counter — all-in-one finance calculator." />
+  <title>ClearCalcy – Loan, EMI, Mortgage, SIP, GST &amp; Split Bill Calculator</title>
+  <meta name="description" content="Download ClearCalcy: fast, accurate multi-currency financial calculator app. Calculate Loan EMI, Mortgage (PITI &amp; PMI), Prepayment Savings, SIP Step-Up, GST, VAT, Split Bill, Group Trip Settlement &amp; Cash Counter." />
+  <meta name="keywords" content="ClearCalcy, EMI calculator, loan calculator, mortgage calculator, PITI PMI calculator, loan prepayment calculator, SIP step up calculator, GST calculator, VAT calculator, split bill app, group trip expense splitter, cash counter, Android finance app" />
+  <meta name="author" content="Sarvesh Pandey" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://sarveshpandey248.github.io/calculator/" />
+
+  <!-- Open Graph / Social Previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sarveshpandey248.github.io/calculator/" />
+  <meta property="og:title" content="ClearCalcy – Smart Finance, Loan EMI, Mortgage &amp; Split Bill Suite" />
+  <meta property="og:description" content="21+ financial &amp; daily calculators across 7 currencies (INR, USD, GBP, EUR, CAD, AUD, AED). Free on Google Play." />
+  <meta property="og:image" content="https://sarveshpandey248.github.io/calculator/src/clearcalcy_banner.png" />
+  <meta property="og:site_name" content="ClearCalcy" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ClearCalcy – Loan, EMI, Mortgage, SIP &amp; Split Bill" />
+  <meta name="twitter:description" content="21+ multi-currency financial calculators with PDF export, saved quotes &amp; group trip settlement." />
+  <meta name="twitter:image" content="https://sarveshpandey248.github.io/calculator/src/clearcalcy_banner.png" />
+
+  <!-- Structured Data: MobileApplication + FAQPage -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MobileApplication",
+        "name": "ClearCalcy: Loan, Mortgage & EMI Calculator",
+        "operatingSystem": "Android",
+        "applicationCategory": "FinanceApplication",
+        "url": "https://sarveshpandey248.github.io/calculator/",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.sarvesh.bhejocalculator",
+        "image": "https://sarveshpandey248.github.io/calculator/src/clearcalcy_logo.png",
+        "screenshot": "https://sarveshpandey248.github.io/calculator/src/screenshots/01_home_india.png",
+        "description": "All-in-one multi-currency financial calculator app for Loan EMI, Mortgage (PITI & PMI), Prepayment, SIP Step-Up, GST, VAT, Split Bill, Group Trip Split & Cash Counter.",
+        "author": { "@type": "Person", "name": "Sarvesh Pandey" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is ClearCalcy free to download and use?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, ClearCalcy is free on Google Play with all 21+ financial and daily calculators unlocked with no forced sign-up."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which currencies does ClearCalcy support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ClearCalcy supports INR, USD, GBP, EUR, CAD, AUD, and AED with automatic region formatting (Lakhs/Crores for India and Millions/Billions globally)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can ClearCalcy split group trip expenses and calculate who pays whom?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes! The Group / Trip Split tool tracks who paid each bill, splits among selected members, auto-saves trips locally, and shows the minimum transfers needed to settle up."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/x-icon" href="src/favicon.ico" />
   <link rel="icon" type="image/png" sizes="32x32" href="src/favicon.png" />
-  <link rel="apple-touch-icon" href="src/favicon.png" />
+  <link rel="apple-touch-icon" href="src/clearcalcy_logo.png" />
+
   <style>
     :root {
-      --bg:        #09110e;
-      --bg2:       #0d1a14;
-      --surface:   #111f18;
-      --surface2:  #172419;
-      --border:    #1e3027;
-      --accent:    #1db954;
-      --accent2:   #0e8c3c;
-      --teal:      #2dd4bf;
-      --text:      #e8f2ec;
-      --muted:     #7da68a;
-      --radius:    16px;
-      --radius-sm: 10px;
+      --bg: #050b09;
+      --bg2: #0a1411;
+      --surface: rgba(16, 32, 27, 0.78);
+      --surface-solid: #10201b;
+      --surface2: #152922;
+      --border: rgba(77, 182, 172, 0.16);
+      --border-hi: rgba(77, 182, 172, 0.42);
+      --accent: #14b8a6;
+      --accent-hi: #4db6ac;
+      --mint: #99f6e4;
+      --text: #eef7f4;
+      --muted: #8fb3a8;
+      --radius: 20px;
+      --radius-sm: 12px;
     }
+
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
@@ -36,366 +110,463 @@
       line-height: 1.6;
     }
 
+    /* Subtle grid background */
+    .bg-grid {
+      position: fixed; inset: 0; z-index: -2; pointer-events: none;
+      background-image:
+        linear-gradient(rgba(77,182,172,.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(77,182,172,.035) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse at 50% 20%, #000 35%, transparent 80%);
+    }
+
     /* ─── NAV ─── */
     nav {
       position: sticky; top: 0; z-index: 100;
       display: flex; align-items: center; justify-content: space-between;
       padding: 14px 40px;
-      background: rgba(9,17,14,.9);
+      background: rgba(5, 11, 9, 0.82);
       backdrop-filter: blur(20px);
       border-bottom: 1px solid var(--border);
     }
-    .nav-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-    .nav-logo img { width: 36px; height: 36px; border-radius: 10px; object-fit: cover; }
-    .nav-logo span { font-family: 'Playfair Display', serif; font-size: 20px; color: var(--text); font-weight: 700; }
-    .nav-links { display: flex; gap: 24px; align-items: center; }
+    .nav-logo { display: flex; align-items: center; gap: 11px; text-decoration: none; }
+    .nav-logo img { width: 38px; height: 38px; border-radius: 11px; object-fit: cover; box-shadow: 0 4px 16px rgba(20,184,166,.28); }
+    .nav-logo span { font-family: 'Space Grotesk', sans-serif; font-size: 21px; color: var(--text); font-weight: 700; letter-spacing: -.02em; }
+    .nav-links { display: flex; gap: 26px; align-items: center; }
     .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; transition: color .2s; }
-    .nav-links a:hover { color: var(--accent); }
+    .nav-links a:hover { color: var(--mint); }
     .nav-cta {
-      background: var(--accent) !important; color: #071008 !important;
-      padding: 8px 18px; border-radius: 8px; font-weight: 700 !important; font-size: 13px !important;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-hi) 100%) !important;
+      color: #041714 !important; padding: 9px 18px; border-radius: 10px;
+      font-weight: 700 !important; font-size: 13.5px !important;
+      box-shadow: 0 4px 18px rgba(20,184,166,.28);
+      transition: transform .2s, box-shadow .2s !important;
     }
-    .nav-cta:hover { background: #25e066 !important; transform: translateY(-1px); }
+    .nav-cta:hover { transform: translateY(-2px); box-shadow: 0 8px 26px rgba(77,182,172,.4); }
 
     /* ─── HERO ─── */
     .hero {
-      position: relative;
-      display: flex; flex-direction: column; align-items: center;
-      padding: 80px 24px 52px;
-      text-align: center;
-      overflow: hidden;
+      position: relative; padding: 72px 24px 64px;
+      max-width: 1180px; margin: 0 auto;
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center;
     }
-    .hero-glow {
-      position: absolute; top: -80px; left: 50%; transform: translateX(-50%);
-      width: 800px; height: 600px;
-      background: radial-gradient(ellipse, rgba(29,185,84,.1) 0%, transparent 65%);
-      pointer-events: none;
+    .aurora {
+      position: absolute; border-radius: 50%; filter: blur(90px); pointer-events: none; z-index: -1;
+      animation: drift 10s ease-in-out infinite alternate;
     }
-    /* ─── APP PREVIEW BANNER (below hero) ─── */
-    .app-preview {
-      padding: 0 24px 72px;
-      display: flex; justify-content: center;
-      background: var(--bg);
+    .aurora-1 { width: 460px; height: 460px; top: -80px; left: -60px; background: rgba(20,184,166,.18); }
+    .aurora-2 { width: 380px; height: 380px; bottom: -40px; right: -40px; background: rgba(0,121,107,.2); animation-delay: -4s; }
+    @keyframes drift {
+      from { transform: translate(0, 0) scale(1); }
+      to   { transform: translate(24px, -18px) scale(1.08); }
     }
-    .app-preview-inner {
-      width: 100%; max-width: 780px;
-      border-radius: 20px; overflow: hidden;
-      box-shadow: 0 20px 70px rgba(0,0,0,.55);
-      border: 1px solid var(--border);
-      animation: fadeUp .8s .5s ease both;
-      opacity: 0;
-    }
-    .app-preview-inner img { width: 100%; display: block; }
 
     .hero-badge {
-      display: inline-flex; align-items: center; gap: 6px;
-      background: rgba(29,185,84,.1); border: 1px solid rgba(29,185,84,.22);
-      color: var(--accent); font-size: 12px; font-weight: 700;
-      letter-spacing: .08em; text-transform: uppercase;
-      padding: 5px 14px; border-radius: 20px;
-      margin-bottom: 20px; position: relative; z-index: 1;
-      animation: fadeUp .7s .1s ease both;
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(20,184,166,.12); border: 1px solid var(--border-hi);
+      color: var(--mint); font-size: 12px; font-weight: 700;
+      letter-spacing: .06em; text-transform: uppercase;
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 20px;
+      animation: fadeUp .7s .05s ease both;
     }
-    h1 {
-      font-family: 'Playfair Display', serif;
-      font-size: clamp(34px, 6vw, 62px);
-      font-weight: 800; line-height: 1.1; letter-spacing: -.02em;
-      margin-bottom: 20px; position: relative; z-index: 1;
-      animation: fadeUp .7s .2s ease both;
+    .hero h1 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(34px, 4.8vw, 58px);
+      font-weight: 700; line-height: 1.07; letter-spacing: -.03em;
+      margin-bottom: 18px; animation: fadeUp .7s .15s ease both;
     }
-    h1 em {
+    .hero h1 em {
       font-style: normal;
-      background: linear-gradient(120deg, var(--accent) 0%, var(--teal) 100%);
+      background: linear-gradient(120deg, var(--accent-hi) 0%, var(--mint) 100%);
       -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
     }
     .hero-sub {
-      font-size: clamp(15px, 2vw, 18px); color: var(--muted);
-      max-width: 520px; margin: 0 auto 36px;
-      position: relative; z-index: 1;
-      animation: fadeUp .7s .3s ease both;
+      font-size: 17px; color: var(--muted); max-width: 540px; margin-bottom: 30px;
+      animation: fadeUp .7s .25s ease both;
     }
-    .hero-actions {
-      display: flex; gap: 14px; flex-wrap: wrap; justify-content: center;
-      position: relative; z-index: 1;
-      animation: fadeUp .7s .4s ease both;
-    }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; animation: fadeUp .7s .35s ease both; }
+
     .btn {
       display: inline-flex; align-items: center; gap: 10px;
-      padding: 14px 28px; border-radius: var(--radius-sm);
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 15px; font-weight: 700;
-      text-decoration: none; transition: all .2s ease;
+      padding: 14px 26px; border-radius: var(--radius-sm);
+      font-family: 'Plus Jakarta Sans', sans-serif; font-size: 15px; font-weight: 700;
+      text-decoration: none; transition: all .22s ease; cursor: pointer; border: none;
     }
-    .btn-primary { background: var(--accent); color: #071008; }
-    .btn-primary:hover { background: #25e066; transform: translateY(-2px); box-shadow: 0 10px 32px rgba(29,185,84,.28); }
-    .btn-ghost { background: transparent; color: var(--text); border: 1px solid var(--border); }
-    .btn-ghost:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-hi) 100%);
+      color: #041714; position: relative; overflow: hidden;
+      box-shadow: 0 10px 30px rgba(20,184,166,.26);
+    }
+    .btn-primary::after {
+      content: ''; position: absolute; top: 0; left: -120%; width: 60%; height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent);
+      transform: skewX(-20deg); animation: shine 4s infinite;
+    }
+    @keyframes shine { 0%, 75% { left: -120%; } 100% { left: 160%; } }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(77,182,172,.38); }
+    .btn-ghost { background: var(--surface); color: var(--text); border: 1px solid var(--border); backdrop-filter: blur(10px); }
+    .btn-ghost:hover { border-color: var(--accent-hi); color: var(--mint); transform: translateY(-2px); }
 
-    /* ─── STATS ─── */
-    .stats {
-      display: flex; justify-content: center; gap: 56px; flex-wrap: wrap;
-      padding: 36px 24px;
-      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    /* ─── LIVE MINI EMI WIDGET (Hero Right) ─── */
+    .live-widget {
       background: var(--surface);
+      backdrop-filter: blur(22px);
+      border: 1px solid var(--border-hi);
+      border-radius: 24px;
+      padding: 26px;
+      box-shadow: 0 28px 70px rgba(0,0,0,.55);
+      animation: fadeUp .8s .3s ease both;
+    }
+    .widget-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 18px; }
+    .widget-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--mint); }
+    .curr-toggle {
+      display: inline-flex; background: var(--bg2); border: 1px solid var(--border); border-radius: 999px; padding: 3px;
+    }
+    .curr-btn {
+      background: transparent; border: none; color: var(--muted); font-size: 12px; font-weight: 700;
+      padding: 4px 10px; border-radius: 999px; cursor: pointer; font-family: inherit;
+    }
+    .curr-btn.active { background: var(--accent); color: #041714; }
+    .widget-result {
+      background: linear-gradient(135deg, rgba(20,184,166,.18), rgba(0,121,107,.22));
+      border: 1px solid var(--border);
+      border-radius: 16px; padding: 18px; text-align: center; margin-bottom: 18px;
+    }
+    .widget-result small { font-size: 12px; color: var(--muted); display: block; margin-bottom: 4px; }
+    .widget-emi { font-family: 'Space Grotesk', sans-serif; font-size: 32px; font-weight: 700; color: #fff; }
+    .widget-row { margin-bottom: 14px; }
+    .widget-row-head { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 6px; }
+    .widget-row-head span:last-child { font-weight: 700; color: var(--mint); }
+    .widget-row input[type="range"] { width: 100%; accent-color: var(--accent-hi); cursor: pointer; }
+    .widget-foot { text-align: center; font-size: 12px; color: var(--muted); margin-top: 8px; }
+
+    /* ─── BANNER SHOWCASE ─── */
+    .banner-wrap { max-width: 960px; margin: 0 auto 72px; padding: 0 24px; }
+    .banner-card {
+      border-radius: 22px; overflow: hidden; border: 1px solid var(--border);
+      box-shadow: 0 24px 80px rgba(0,0,0,.6);
+      animation: floatBanner 6s ease-in-out infinite;
+    }
+    .banner-card img { width: 100%; display: block; }
+    @keyframes floatBanner { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+
+    /* ─── STATS STRIP ─── */
+    .stats {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+      max-width: 1040px; margin: 0 auto 80px; padding: 28px 24px;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
     }
     .stat { text-align: center; }
-    .stat-num { font-family: 'Playfair Display', serif; font-size: 34px; font-weight: 800; color: var(--accent); line-height: 1; }
-    .stat-label { font-size: 13px; color: var(--muted); margin-top: 4px; font-weight: 500; }
+    .stat-num { font-family: 'Space Grotesk', sans-serif; font-size: 34px; font-weight: 700; color: var(--mint); }
+    .stat-label { font-size: 13px; color: var(--muted); margin-top: 4px; }
 
-    /* ─── FEATURES ─── */
-    .features-section { padding: 88px 24px; background: var(--bg2); }
-    .features-inner { max-width: 1080px; margin: 0 auto; }
-    .features-header { text-align: center; margin-bottom: 56px; }
-    .section-label { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
-    .section-title { font-family: 'Playfair Display', serif; font-size: clamp(26px, 4vw, 40px); font-weight: 800; line-height: 1.15; margin-bottom: 14px; }
-    .section-sub { color: var(--muted); font-size: 16px; max-width: 540px; }
-    .features-header .section-sub { margin: 0 auto; }
+    /* ─── FEATURES + FILTER TABS ─── */
+    .section { padding: 80px 24px; }
+    .section-alt { background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .container { max-width: 1120px; margin: 0 auto; }
+    .section-head { text-align: center; margin-bottom: 36px; }
+    .section-label { display: inline-block; font-size: 11.5px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent-hi); margin-bottom: 10px; }
+    .section-title { font-family: 'Space Grotesk', sans-serif; font-size: clamp(26px, 4vw, 40px); font-weight: 700; line-height: 1.12; margin-bottom: 12px; }
+    .section-sub { color: var(--muted); font-size: 16px; max-width: 580px; margin: 0 auto; }
 
-    .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 14px; }
+    .filter-tabs { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; margin-bottom: 34px; }
+    .filter-btn {
+      background: var(--surface-solid); border: 1px solid var(--border); color: var(--muted);
+      padding: 9px 18px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      cursor: pointer; transition: all .2s; font-family: inherit;
+    }
+    .filter-btn:hover { border-color: var(--accent-hi); color: var(--text); }
+    .filter-btn.active { background: var(--accent); border-color: var(--accent); color: #041714; font-weight: 700; }
+
+    .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
     .tool-card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 26px 18px 20px; text-align: center;
-      transition: border-color .25s, transform .25s, box-shadow .25s;
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 24px 20px; transition: transform .25s, border-color .25s, box-shadow .25s;
     }
-    .tool-card:hover { border-color: var(--accent2); transform: translateY(-4px); box-shadow: 0 14px 44px rgba(0,0,0,.35); }
-    .tool-emoji { font-size: 32px; margin-bottom: 12px; display: block; }
-    .tool-card h3 { font-size: 14px; font-weight: 700; margin-bottom: 6px; }
-    .tool-card p { font-size: 12px; color: var(--muted); line-height: 1.5; }
-
-    /* ─── SCREENSHOTS ─── */
-    .screenshots-section { padding: 88px 0; background: var(--bg); overflow: hidden; }
-    .screenshots-header { text-align: center; padding: 0 24px; margin-bottom: 48px; }
-    .screenshots-header .section-sub { margin: 0 auto; }
-
-    .scroll-wrap { position: relative; }
-    .scroll-wrap::before, .scroll-wrap::after {
-      content: ''; position: absolute; top: 0; bottom: 0; width: 100px; z-index: 2; pointer-events: none;
+    .tool-card.hidden { display: none; }
+    .tool-card:hover { transform: translateY(-5px); border-color: var(--border-hi); box-shadow: 0 18px 46px rgba(0,0,0,.45); }
+    .tool-icon {
+      width: 46px; height: 46px; border-radius: 13px;
+      background: rgba(20,184,166,.12); border: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: center; font-size: 22px; margin-bottom: 14px;
     }
-    .scroll-wrap::before { left: 0; background: linear-gradient(to right, var(--bg), transparent); }
-    .scroll-wrap::after  { right: 0; background: linear-gradient(to left,  var(--bg), transparent); }
+    .tool-card h3 { font-size: 15.5px; font-weight: 700; margin-bottom: 6px; }
+    .tool-card p { font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+    /* ─── SCREENSHOTS CAROUSEL ─── */
+    .carousel-shell { position: relative; max-width: 1180px; margin: 0 auto; }
     .scroll-track {
-      display: flex; gap: 18px; padding: 12px 80px;
-      overflow-x: auto; scroll-snap-type: x mandatory;
-      -webkit-overflow-scrolling: touch; scrollbar-width: none;
+      display: flex; gap: 20px; padding: 16px 64px;
+      overflow-x: auto; scroll-behavior: smooth; scroll-snap-type: x mandatory;
+      scrollbar-width: none; cursor: grab;
     }
+    .scroll-track.dragging { cursor: grabbing; scroll-behavior: auto; }
     .scroll-track::-webkit-scrollbar { display: none; }
     .screenshot-item {
-      flex: 0 0 auto; scroll-snap-align: center;
-      width: 195px; border-radius: 22px; overflow: hidden;
-      box-shadow: 0 12px 48px rgba(0,0,0,.55);
-      border: 1px solid var(--border);
-      transition: transform .3s, box-shadow .3s;
+      flex: 0 0 auto; scroll-snap-align: start; width: 224px;
+      border-radius: 22px; overflow: hidden; border: 1px solid var(--border);
+      background: var(--surface-solid); box-shadow: 0 16px 48px rgba(0,0,0,.55);
+      transition: transform .28s, border-color .28s; cursor: zoom-in;
     }
-    .screenshot-item:hover { transform: scale(1.05) translateY(-5px); box-shadow: 0 22px 64px rgba(0,0,0,.65); }
-    .screenshot-item img { width: 100%; display: block; }
+    .screenshot-item:hover { transform: translateY(-6px) scale(1.03); border-color: var(--accent-hi); }
+    .screenshot-item img { width: 100%; display: block; pointer-events: none; }
+    .screenshot-cap { padding: 10px 12px; font-size: 12.5px; font-weight: 600; color: var(--muted); text-align: center; border-top: 1px solid var(--border); }
 
-    /* ─── AUDIENCE + SAFETY ─── */
-    .audience-section { padding: 88px 24px; background: var(--surface); }
-    .audience-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
-    .audience-list { list-style: none; margin-top: 24px; }
-    .audience-list li { display: flex; align-items: center; gap: 14px; padding: 13px 0; border-bottom: 1px solid var(--border); font-size: 15px; font-weight: 500; }
-    .audience-list li:last-child { border-bottom: none; }
-    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
-
-    .data-safety { background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius); padding: 28px; }
-    .data-safety h3 { font-size: 16px; font-weight: 700; margin-bottom: 18px; }
-    .safety-item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 16px; }
-    .safety-item:last-child { margin-bottom: 0; }
-    .safety-check {
-      width: 22px; height: 22px; border-radius: 50%;
-      background: rgba(29,185,84,.12); border: 1px solid rgba(29,185,84,.28);
+    .carousel-btn {
+      position: absolute; top: 46%; transform: translateY(-50%); z-index: 5;
+      width: 44px; height: 44px; border-radius: 50%;
+      background: rgba(16,32,27,.94); border: 1px solid var(--border-hi);
+      color: var(--text); font-size: 22px; font-weight: 700;
       display: flex; align-items: center; justify-content: center;
-      flex-shrink: 0; font-size: 11px; color: var(--accent); margin-top: 2px;
+      cursor: pointer; transition: all .2s; box-shadow: 0 8px 24px rgba(0,0,0,.5);
     }
-    .safety-item strong { display: block; font-size: 14px; color: var(--text); margin-bottom: 2px; }
-    .safety-item p { font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .carousel-btn:hover { background: var(--accent); color: #041714; }
+    .carousel-btn.prev { left: 10px; }
+    .carousel-btn.next { right: 10px; }
 
-    /* ─── CTA ─── */
-    .cta-section { padding: 100px 24px; text-align: center; background: var(--bg2); position: relative; overflow: hidden; }
-    .cta-section::before {
-      content: ''; position: absolute; top: -100px; left: 50%; transform: translateX(-50%);
-      width: 600px; height: 500px;
-      background: radial-gradient(ellipse, rgba(29,185,84,.09) 0%, transparent 70%);
-      pointer-events: none;
+    /* Lightbox */
+    .lightbox {
+      position: fixed; inset: 0; z-index: 300; background: rgba(3,8,6,.88); backdrop-filter: blur(10px);
+      display: none; align-items: center; justify-content: center; padding: 24px;
     }
-    .cta-section .section-sub { margin: 0 auto 40px; }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-height: 86vh; max-width: 92vw; border-radius: 22px; border: 1px solid var(--border-hi); box-shadow: 0 24px 80px rgba(0,0,0,.8); }
+    .lightbox-close {
+      position: absolute; top: 20px; right: 24px; background: var(--surface-solid);
+      border: 1px solid var(--border); color: var(--text); width: 40px; height: 40px;
+      border-radius: 50%; font-size: 20px; cursor: pointer;
+    }
 
-    /* ─── FOOTER ─── */
-    footer { background: var(--bg); border-top: 1px solid var(--border); padding: 32px 24px; text-align: center; }
-    .footer-links { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin-bottom: 14px; }
-    .footer-links a { color: var(--muted); text-decoration: none; font-size: 14px; transition: color .2s; }
-    .footer-links a:hover { color: var(--accent); }
+    /* ─── FAQ ACCORDION ─── */
+    .faq-list { max-width: 780px; margin: 0 auto; display: grid; gap: 12px; }
+    .faq-item {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm);
+      overflow: hidden; transition: border-color .2s;
+    }
+    .faq-item.open { border-color: var(--border-hi); }
+    .faq-q {
+      width: 100%; background: transparent; border: none; color: var(--text);
+      padding: 18px 20px; text-align: left; font-family: inherit;
+      font-size: 15px; font-weight: 700; display: flex; justify-content: space-between; align-items: center;
+      cursor: pointer;
+    }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height .28s ease; padding: 0 20px; color: var(--muted); font-size: 14px; }
+    .faq-item.open .faq-a { max-height: 180px; padding-bottom: 18px; }
+
+    /* ─── CTA & FOOTER ─── */
+    .cta-box {
+      max-width: 860px; margin: 0 auto; text-align: center;
+      background: linear-gradient(135deg, rgba(20,184,166,.16), rgba(0,121,107,.12));
+      border: 1px solid var(--border-hi); border-radius: 28px; padding: 56px 28px;
+    }
+    footer { border-top: 1px solid var(--border); padding: 34px 24px 84px; text-align: center; }
+    .footer-links { display: flex; gap: 24px; justify-content: center; flex-wrap: wrap; margin-bottom: 12px; }
+    .footer-links a { color: var(--muted); text-decoration: none; font-size: 14px; }
+    .footer-links a:hover { color: var(--mint); }
     .footer-copy { font-size: 13px; color: var(--muted); }
-    .footer-copy span { color: var(--accent); }
+    .footer-copy span { color: var(--mint); }
 
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(24px); }
-      to   { opacity: 1; transform: translateY(0); }
+    /* Sticky mobile CTA */
+    .sticky-cta {
+      display: none; position: fixed; bottom: 14px; left: 16px; right: 16px; z-index: 90;
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-hi) 100%);
+      color: #041714; text-decoration: none; font-weight: 800; font-size: 14.5px;
+      padding: 14px 20px; border-radius: 14px; text-align: center;
+      box-shadow: 0 12px 32px rgba(0,0,0,.6);
     }
 
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .6s ease, transform .6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; padding-top: 44px; text-align: center; }
+      .hero-sub, .hero-actions { margin-left: auto; margin-right: auto; justify-content: center; }
+      .stats { grid-template-columns: repeat(2, 1fr); }
+    }
     @media (max-width: 720px) {
       nav { padding: 12px 16px; }
       .nav-links { display: none; }
-      .audience-inner { grid-template-columns: 1fr; gap: 36px; }
-      .stats { gap: 28px; }
-      .tools-grid { grid-template-columns: repeat(2, 1fr); }
-      .screenshot-item { width: 160px; }
+      .scroll-track { padding: 12px 20px; }
+      .screenshot-item { width: 176px; }
+      .carousel-btn { width: 36px; height: 36px; font-size: 18px; }
+      .sticky-cta { display: block; }
     }
   </style>
 </head>
 <body>
+<div class="bg-grid" aria-hidden="true"></div>
 
 <!-- NAV -->
 <nav>
   <a class="nav-logo" href="#">
-    <img src="src/bhejocalc_logo.png" alt="BhejoCalculator" />
-    <span>BhejoCalc</span>
+    <img src="src/clearcalcy_logo.png" alt="ClearCalcy Logo" />
+    <span>ClearCalcy</span>
   </a>
   <div class="nav-links">
-    <a href="#features">Features</a>
+    <a href="#features">Calculators</a>
     <a href="#screenshots">Screenshots</a>
+    <a href="#faq">FAQ</a>
     <a href="privacy.html">Privacy</a>
     <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.sarvesh.bhejocalculator" target="_blank" rel="noopener">Download Free</a>
   </div>
 </nav>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-glow"></div>
+<!-- HERO WITH LIVE EMI WIDGET -->
+<header class="hero">
+  <div class="aurora aurora-1"></div>
+  <div class="aurora aurora-2"></div>
 
-  <span class="hero-badge">🇮🇳 Made in India &nbsp;·&nbsp; For the World &nbsp;·&nbsp; Free on Google Play</span>
-
-  <h1>All Your <em>Financial</em><br>Calculations. One App.</h1>
-
-  <p class="hero-sub">
-    BhejoCalculator is a fast, simple, and accurate financial calculator designed for daily use —
-    GST, EMI, SIP, FD and Cash Counter, all in one place.
-  </p>
-
-  <div class="hero-actions">
-    <a class="btn btn-primary"
-       href="https://play.google.com/store/apps/details?id=com.sarvesh.bhejocalculator"
-       target="_blank" rel="noopener">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M3 20.5v-17c0-.83 1-.83 1.5-.5l14 8.5a.75.75 0 010 1L4.5 21c-.5.33-1.5.33-1.5-.5z"/>
-      </svg>
-      Get it on Google Play
-    </a>
-    <a class="btn btn-ghost" href="#screenshots">View Screenshots</a>
+  <div>
+    <span class="hero-badge">🇮🇳 Made in India · Built for the World · Free on Android</span>
+    <h1>All Your <em>Financial</em><br>Calculations. One App.</h1>
+    <p class="hero-sub">
+      ClearCalcy packs 21+ smart calculators into one fast app — Loan EMI, Mortgage (PITI &amp; PMI), Prepayment Savings, SIP Step-Up, GST, VAT, Split Bill &amp; Group Trip Settlement.
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.sarvesh.bhejocalculator" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M3 20.5v-17c0-.83 1-.83 1.5-.5l14 8.5a.75.75 0 010 1L4.5 21c-.5.33-1.5.33-1.5-.5z"/>
+        </svg>
+        Get it on Google Play
+      </a>
+      <a class="btn btn-ghost" href="#screenshots">Preview App</a>
+    </div>
   </div>
-</section>
 
-<!-- APP PREVIEW BANNER -->
-<div class="app-preview">
-  <div class="app-preview-inner">
-    <img src="src/bhejocalc_banner.png" alt="BhejoCalculator – All-In-One Financial & Cash Calculator" />
+  <!-- Interactive Live Preview Widget -->
+  <aside class="live-widget" aria-label="Interactive Loan EMI Preview">
+    <div class="widget-top">
+      <span class="widget-title">Live EMI Preview</span>
+      <div class="curr-toggle">
+        <button class="curr-btn active" data-curr="INR" type="button">₹ INR</button>
+        <button class="curr-btn" data-curr="USD" type="button">$ USD</button>
+      </div>
+    </div>
+    <div class="widget-result">
+      <small>Estimated Monthly EMI</small>
+      <div class="widget-emi" id="liveEmi">₹21,696</div>
+    </div>
+    <div class="widget-row">
+      <div class="widget-row-head"><span>Loan Amount</span><span id="lblAmount">₹25,00,000</span></div>
+      <input id="rngAmount" type="range" min="100000" max="10000000" step="50000" value="2500000" />
+    </div>
+    <div class="widget-row">
+      <div class="widget-row-head"><span>Interest Rate</span><span id="lblRate">8.5% p.a.</span></div>
+      <input id="rngRate" type="range" min="3" max="20" step="0.1" value="8.5" />
+    </div>
+    <div class="widget-row">
+      <div class="widget-row-head"><span>Tenure</span><span id="lblYears">20 Years</span></div>
+      <input id="rngYears" type="range" min="1" max="30" step="1" value="20" />
+    </div>
+    <p class="widget-foot">Want Prepayment Savings, Donut Charts &amp; PDF Export? Get the full app free.</p>
+  </aside>
+</header>
+
+<!-- FEATURE BANNER -->
+<div class="banner-wrap reveal">
+  <div class="banner-card">
+    <img src="src/clearcalcy_banner.png" alt="ClearCalcy – EMI, Mortgage, SIP, GST &amp; Split Bill Suite" />
   </div>
 </div>
 
 <!-- STATS -->
-<div class="stats">
-  <div class="stat"><div class="stat-num">12+</div><div class="stat-label">Financial Tools</div></div>
-  <div class="stat"><div class="stat-num">Free</div><div class="stat-label">No Paywalls</div></div>
-  <div class="stat"><div class="stat-num">0</div><div class="stat-label">Data Collected</div></div>
-  <div class="stat"><div class="stat-num">3+</div><div class="stat-label">Rated for Ages</div></div>
-</div>
+<section class="stats reveal" aria-label="Key Numbers">
+  <div class="stat"><div class="stat-num" data-count="21" data-suffix="+">21+</div><div class="stat-label">Financial &amp; Daily Tools</div></div>
+  <div class="stat"><div class="stat-num" data-count="7" data-suffix="">7</div><div class="stat-label">Global Currencies</div></div>
+  <div class="stat"><div class="stat-num">0</div><div class="stat-label">Forced Sign-Ups</div></div>
+  <div class="stat"><div class="stat-num">3+</div><div class="stat-label">Rated on Google Play</div></div>
+</section>
 
 <!-- FEATURES -->
-<section class="features-section" id="features">
-  <div class="features-inner">
-    <div class="features-header">
-      <span class="section-label">What's Inside</span>
-      <h2 class="section-title">Every Financial Tool<br>You Actually Need</h2>
-      <p class="section-sub">From shop owners to students — BhejoCalculator handles the numbers so you can focus on decisions.</p>
+<section class="section section-alt" id="features">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label">21+ Tools Inside</span>
+      <h2 class="section-title">Everything You Need for Loans, Wealth &amp; Daily Bills</h2>
+      <p class="section-sub">Auto-adapts to your region across India, US, UK, Eurozone, Canada, Australia &amp; UAE.</p>
     </div>
+
+    <div class="filter-tabs" role="tablist" aria-label="Filter Calculators">
+      <button class="filter-btn active" data-filter="all" type="button">All Tools</button>
+      <button class="filter-btn" data-filter="loans" type="button">Loans &amp; Mortgages</button>
+      <button class="filter-btn" data-filter="invest" type="button">Investments</button>
+      <button class="filter-btn" data-filter="utilities" type="button">Tax &amp; Split Bill</button>
+    </div>
+
     <div class="tools-grid">
-      <div class="tool-card"><span class="tool-emoji">🧾</span><h3>GST Calculator</h3><p>Inclusive & exclusive with all Indian slabs (0–28%)</p></div>
-      <div class="tool-card"><span class="tool-emoji">🚗</span><h3>EMI Calculator</h3><p>Plan loan repayments with full payment breakdown</p></div>
-      <div class="tool-card"><span class="tool-emoji">📈</span><h3>SIP Calculator</h3><p>Estimate monthly investment growth with returns</p></div>
-      <div class="tool-card"><span class="tool-emoji">🏦</span><h3>FD Calculator</h3><p>Simple & compound interest on fixed deposits</p></div>
-      <div class="tool-card"><span class="tool-emoji">💵</span><h3>Cash Counter</h3><p>Count Indian currency notes and coins instantly</p></div>
-      <div class="tool-card"><span class="tool-emoji">🔁</span><h3>RD Calculator</h3><p>Recurring deposit maturity with projections</p></div>
-      <div class="tool-card"><span class="tool-emoji">🏛️</span><h3>PPF Calculator</h3><p>Public Provident Fund returns over investment period</p></div>
-      <div class="tool-card"><span class="tool-emoji">🏷️</span><h3>Discount Calc.</h3><p>Quickly calculate sale prices and savings</p></div>
-      <div class="tool-card"><span class="tool-emoji">⚖️</span><h3>Compare Loans</h3><p>Quick & detailed side-by-side loan comparisons</p></div>
-      <div class="tool-card"><span class="tool-emoji">📊</span><h3>Lumpsum Calc.</h3><p>One-time investment return estimation</p></div>
-      <div class="tool-card"><span class="tool-emoji">💸</span><h3>SWP Calculator</h3><p>Systematic withdrawal planning made simple</p></div>
-      <div class="tool-card"><span class="tool-emoji">🧮</span><h3>Calculator</h3><p>Clean everyday calculator with calculation history</p></div>
+      <div class="tool-card reveal" data-cat="loans"><div class="tool-icon">🏠</div><h3>Mortgage (PITI &amp; PMI)</h3><p>Monthly P&amp;I, property tax, insurance, HOA, automatic PMI &amp; PDF amortization export.</p></div>
+      <div class="tool-card reveal" data-cat="loans"><div class="tool-icon">🚗</div><h3>EMI Calculator</h3><p>Instant loan EMI, interactive donut chart, saved quotes &amp; payment schedule.</p></div>
+      <div class="tool-card reveal" data-cat="loans"><div class="tool-icon">💰</div><h3>Prepayment &amp; Foreclosure</h3><p>See exact interest and years saved via extra monthly payments or lump sum.</p></div>
+      <div class="tool-card reveal" data-cat="loans"><div class="tool-icon">🚙</div><h3>Vehicle Loan &amp; Lease</h3><p>Factor in down payment, trade-in value, sales tax &amp; dealer fees.</p></div>
+      <div class="tool-card reveal" data-cat="loans"><div class="tool-icon">⚖️</div><h3>Compare Loans</h3><p>Quick &amp; detailed side-by-side loan comparisons including processing fees.</p></div>
+      <div class="tool-card reveal" data-cat="invest"><div class="tool-icon">📈</div><h3>SIP &amp; SIP Step-Up</h3><p>Project mutual fund wealth with annual percentage or fixed step-ups.</p></div>
+      <div class="tool-card reveal" data-cat="invest"><div class="tool-icon">🏦</div><h3>FD, RD &amp; PPF</h3><p>Fixed Deposit, Recurring Deposit &amp; PPF annual compounding projections.</p></div>
+      <div class="tool-card reveal" data-cat="invest"><div class="tool-icon">📊</div><h3>Lumpsum, SWP &amp; Interest</h3><p>One-time growth, systematic withdrawals &amp; multi-frequency interest.</p></div>
+      <div class="tool-card reveal" data-cat="utilities"><div class="tool-icon">🧾</div><h3>GST &amp; VAT / Sales Tax</h3><p>Inclusive &amp; exclusive tax with Indian GST slabs and UK/EU/UAE presets.</p></div>
+      <div class="tool-card reveal" data-cat="utilities"><div class="tool-icon">🍽️</div><h3>Split Bill</h3><p>Add multiple bills, choose % or fixed tip, round totals &amp; save bills.</p></div>
+      <div class="tool-card reveal" data-cat="utilities"><div class="tool-icon">🧳</div><h3>Group / Trip Split</h3><p>Log who paid each bill &amp; simplify trip settlements with auto-save.</p></div>
+      <div class="tool-card reveal" data-cat="utilities"><div class="tool-icon">💵</div><h3>Cash Counter &amp; Calc</h3><p>Multi-currency note tally + live-preview calculator with history tape.</p></div>
     </div>
   </div>
 </section>
 
-<!-- SCREENSHOTS -->
-<section class="screenshots-section" id="screenshots">
-  <div class="screenshots-header">
-    <span class="section-label">App Screenshots</span>
-    <h2 class="section-title">Clean. Fast. Purposeful.</h2>
-    <p class="section-sub">Adapts to your preference — dark, light, or follows your system theme. Every screen focused on one job.</p>
-  </div>
-  <div class="scroll-wrap">
-    <div class="scroll-track">
-      <div class="screenshot-item"><img src="src/SC_Home.jpeg" alt="Home – Financial Tools" /></div>      
-      <div class="screenshot-item"><img src="src/SC_Cash.jpeg" alt="Cash Counter" /></div>      
-      <div class="screenshot-item"><img src="src/SC_GST.jpeg" alt="GST Calculator" /></div>
-      <div class="screenshot-item"><img src="src/SC_SIP.jpeg" alt="EMI Calculator" /></div>
-      <div class="screenshot-item"><img src="src/SC_SIP.jpeg" alt="SIP Calculator" /></div>
-      <div class="screenshot-item"><img src="src/SC_FD.jpeg" alt="FD Calculator" /></div>
-      <div class="screenshot-item"><img src="src/SC_Calculator.jpeg" alt="Calculator" /></div>
+<!-- SCREENSHOTS CAROUSEL -->
+<section class="section" id="screenshots">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label">App Preview</span>
+      <h2 class="section-title">Clean. Fast. Purposeful.</h2>
+      <p class="section-sub">Swipe, use the arrows, or click any screenshot to zoom in.</p>
     </div>
+  </div>
+  <div class="carousel-shell">
+    <button class="carousel-btn prev" id="prevBtn" aria-label="Previous screenshot" type="button">‹</button>
+    <div class="scroll-track" id="scrollTrack">
+      <div class="screenshot-item"><img src="src/screenshots/01_home_india.png" alt="ClearCalcy Home – Financial Suite" /><div class="screenshot-cap">Home Financial Suite</div></div>
+      <div class="screenshot-item"><img src="src/screenshots/02_emi_calculator.png" alt="EMI Calculator" /><div class="screenshot-cap">EMI &amp; Donut Breakdown</div></div>
+      <div class="screenshot-item"><img src="src/screenshots/03_prepayment.png" alt="Prepayment Calculator" /><div class="screenshot-cap">Prepayment Savings</div></div>
+      <div class="screenshot-item"><img src="src/screenshots/04_mortgage_us_dark.png" alt="Mortgage Calculator (Dark Mode)" /><div class="screenshot-cap">Mortgage (Dark Mode)</div></div>
+      <div class="screenshot-item"><img src="src/screenshots/05_group_split.png" alt="Group / Trip Split" /><div class="screenshot-cap">Group / Trip Split</div></div>
+      <div class="screenshot-item"><img src="src/screenshots/06_calculator_dark.png" alt="Modern Calculator" /><div class="screenshot-cap">Modern Calculator</div></div>
+    </div>
+    <button class="carousel-btn next" id="nextBtn" aria-label="Next screenshot" type="button">›</button>
   </div>
 </section>
 
-<!-- AUDIENCE + DATA SAFETY -->
-<section class="audience-section">
-  <div class="audience-inner">
-    <div>
-      <span class="section-label">Built For Everyone</span>
-      <h2 class="section-title">Who Uses<br>BhejoCalculator?</h2>
-      <ul class="audience-list">
-        <li><span class="dot"></span>Shop owners &amp; retailers</li>
-        <li><span class="dot"></span>Students</li>
-        <li><span class="dot"></span>Business owners</li>
-        <li><span class="dot"></span>Finance professionals</li>
-        <li><span class="dot"></span>Anyone who handles money daily</li>
-      </ul>
+<!-- FAQ -->
+<section class="section section-alt" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label">Questions</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
     </div>
-    <div class="data-safety">
-      <h3>🔒 Data Safety</h3>
-      <div class="safety-item">
-        <div class="safety-check">✓</div>
-        <div><strong>No data collected</strong><p>We don't collect any personal data from you.</p></div>
+    <div class="faq-list reveal">
+      <div class="faq-item open">
+        <button class="faq-q" type="button">Is ClearCalcy free to use?<span>+</span></button>
+        <div class="faq-a">Yes! All 21+ calculators, saved quotes, split bills, and group trip settlements are free on Google Play with no forced sign-up.</div>
       </div>
-      <div class="safety-item">
-        <div class="safety-check">✓</div>
-        <div><strong>No data shared</strong><p>Your calculations stay on your device only.</p></div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Which currencies and regions are supported?<span>+</span></button>
+        <div class="faq-a">ClearCalcy supports INR (₹), USD ($), GBP (£), EUR (€), CAD, AUD, and AED—automatically formatting Lakhs/Crores for India and Millions/Billions globally.</div>
       </div>
-      <div class="safety-item">
-        <div class="safety-check">✓</div>
-        <div><strong>Calculation only</strong><p>For calculation purposes only — not financial advice.</p></div>
-      </div>
-      <div class="safety-item">
-        <div class="safety-check">✓</div>
-        <div><strong>Rated 3+</strong><p>Safe for all ages, verified on Google Play.</p></div>
+      <div class="faq-item">
+        <button class="faq-q" type="button">Are my saved quotes and trip expenses private?<span>+</span></button>
+        <div class="faq-a">Yes. Your saved loan quotes, split bills, and group trips are stored locally on your device. ClearCalcy does not sell personal financial data.</div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- CTA -->
-<section class="cta-section">
-  <span class="section-label">Free Download</span>
-  <h2 class="section-title">Start Calculating Smarter</h2>
-  <p class="section-sub">Lightweight. Fast. No subscriptions. No paywalls. Just a genuinely useful financial tool in your pocket.</p>
-  <div class="hero-actions">
-    <a class="btn btn-primary"
-       href="https://play.google.com/store/apps/details?id=com.sarvesh.bhejocalculator"
-       target="_blank" rel="noopener">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-        <path d="M3 20.5v-17c0-.83 1-.83 1.5-.5l14 8.5a.75.75 0 010 1L4.5 21c-.5.33-1.5.33-1.5-.5z"/>
-      </svg>
-      Download on Google Play
+<section class="section">
+  <div class="cta-box reveal">
+    <span class="section-label">Free on Android</span>
+    <h2 class="section-title">Start Calculating Smarter Today</h2>
+    <p class="section-sub" style="margin-bottom:28px;">Download ClearCalcy on Google Play — fast, lightweight, and built for everyday financial clarity.</p>
+    <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.sarvesh.bhejocalculator" target="_blank" rel="noopener">
+      Download ClearCalcy Free
     </a>
-    <a class="btn btn-ghost" href="privacy.html">Privacy Policy</a>
   </div>
 </section>
 
@@ -406,8 +577,116 @@
     <a href="privacy.html">Privacy Policy</a>
     <a href="mailto:pluspluslevel@gmail.com">Contact</a>
   </div>
-  <p class="footer-copy">© 2026 <span>Sarvesh Pandey</span> · BhejoCalculator · Made in India 🇮🇳 for the World 🌍</p>
+  <p class="footer-copy">© 2026 <span>Sarvesh Pandey</span> · ClearCalcy · Made in India 🇮🇳 for the World 🌍</p>
 </footer>
 
+<a class="sticky-cta" href="https://play.google.com/store/apps/details?id=com.sarvesh.bhejocalculator" target="_blank" rel="noopener">
+  Download ClearCalcy Free on Google Play
+</a>
+
+<!-- Lightbox Modal -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot Preview">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close preview" type="button">×</button>
+  <img id="lightboxImg" src="" alt="Expanded App Screenshot" />
+</div>
+
+<script>
+  // Reveal on scroll
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e) => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+  // Interactive Live EMI Widget
+  let curr = 'INR';
+  const rngAmount = document.getElementById('rngAmount');
+  const rngRate = document.getElementById('rngRate');
+  const rngYears = document.getElementById('rngYears');
+  const lblAmount = document.getElementById('lblAmount');
+  const lblRate = document.getElementById('lblRate');
+  const lblYears = document.getElementById('lblYears');
+  const liveEmi = document.getElementById('liveEmi');
+
+  function fmt(val) {
+    return curr === 'INR'
+      ? '₹' + Math.round(val).toLocaleString('en-IN')
+      : '$' + Math.round(val).toLocaleString('en-US');
+  }
+  function updateEmi() {
+    const p = parseFloat(rngAmount.value);
+    const r = parseFloat(rngRate.value) / 12 / 100;
+    const n = parseInt(rngYears.value, 10) * 12;
+    const emi = (p * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+    lblAmount.textContent = fmt(p);
+    lblRate.textContent = parseFloat(rngRate.value).toFixed(1) + '% p.a.';
+    lblYears.textContent = rngYears.value + ' Years';
+    liveEmi.textContent = fmt(emi);
+  }
+  [rngAmount, rngRate, rngYears].forEach((el) => el.addEventListener('input', updateEmi));
+  document.querySelectorAll('.curr-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.curr-btn').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      curr = btn.dataset.curr;
+      if (curr === 'USD') {
+        rngAmount.min = 10000; rngAmount.max = 1000000; rngAmount.step = 5000; rngAmount.value = 300000; rngRate.value = 6.5;
+      } else {
+        rngAmount.min = 100000; rngAmount.max = 10000000; rngAmount.step = 50000; rngAmount.value = 2500000; rngRate.value = 8.5;
+      }
+      updateEmi();
+    });
+  });
+  updateEmi();
+
+  // Category filter tabs
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  const toolCards = document.querySelectorAll('.tool-card');
+  filterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      const cat = btn.dataset.filter;
+      toolCards.forEach((card) => {
+        const show = cat === 'all' || card.dataset.cat === cat;
+        card.classList.toggle('hidden', !show);
+        if (show) card.classList.add('visible');
+      });
+    });
+  });
+
+  // Carousel controls + drag + lightbox
+  const track = document.getElementById('scrollTrack');
+  document.getElementById('prevBtn').addEventListener('click', () => track.scrollBy({ left: -260, behavior: 'smooth' }));
+  document.getElementById('nextBtn').addEventListener('click', () => track.scrollBy({ left: 260, behavior: 'smooth' }));
+
+  let isDown = false, moved = false, startX = 0, scrollLeft = 0;
+  track.addEventListener('mousedown', (e) => { isDown = true; moved = false; track.classList.add('dragging'); startX = e.pageX - track.offsetLeft; scrollLeft = track.scrollLeft; });
+  window.addEventListener('mouseup', () => { isDown = false; track.classList.remove('dragging'); });
+  track.addEventListener('mousemove', (e) => {
+    if (!isDown) return;
+    e.preventDefault();
+    moved = true;
+    track.scrollLeft = scrollLeft - (e.pageX - track.offsetLeft - startX) * 1.4;
+  });
+
+  const lightbox = document.getElementById('lightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  document.querySelectorAll('.screenshot-item').forEach((item) => {
+    item.addEventListener('click', () => {
+      if (moved) return;
+      lightboxImg.src = item.querySelector('img').src;
+      lightbox.classList.add('open');
+    });
+  });
+  document.getElementById('lightboxClose').addEventListener('click', () => lightbox.classList.remove('open'));
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.classList.remove('open'); });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach((btn) => {
+    btn.addEventListener('click', () => btn.parentElement.classList.toggle('open'));
+  });
+</script>
 </body>
 </html>
